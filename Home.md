@@ -36,6 +36,68 @@ we see there are a path from this junction to : 626204 and 943029 : <br>
 <img width="500" alt="3" src="https://user-images.githubusercontent.com/69496372/89976747-f0f19200-dc71-11ea-9c97-c6e474b496cd.png"><br>
 we search about these two junctions (by a coordinates) in map to see if it matches: <br>
 <img width="550" height="250" alt="4" src="https://user-images.githubusercontent.com/69496372/89976748-f18a2880-dc71-11ea-931c-b887e15fbdc1.png">
+<br>
 
+***
+> problems.csv
+<br>
+include 100 row , each row consists of _source junction_ and _destination junction_
 
+***
+> stats.py
+<br>
+map_statistics function prints some information about roads graph <br>
+to run : <br>
+
+```
+$ python stats.py
+```
+<br>
+<img width="650" height="120" alt="Untitled" src="https://user-images.githubusercontent.com/69496372/89977424-c3a5e380-dc73-11ea-9a94-78a1956e25a1.png">
+<br>
+<br>
+> main.py
+<br>
+
+## we want to compute the shortest expected travel time from source junction to destination junction :
+
+# UCS
+<br>
+find_ucs_route function in UCS.py expect two parameters source junction index and destination index , and compute the shortest expected travel time from source to 
+destination according to UCS algorithm <br>
+we choose some problems from problems.csv and output the result to UCSRuns.txt 
+<br>
+in main.py , we can compute the path itself from source to destination junctions : <br>
+
+```
+$ python main.py ucs 30 50  
+// 30 21 44 73 55
+```
+
+# A*
+<br>
+find_ucs_route function in Astar.py expect four parameters source junction index ,destination index , f function and heuristic function .
+ and compute the shortest expected travel time from source to 
+destination according to A* algorithm <br>
+we choose some problems from problems.csv and output the result to AStarRuns.txt 
+<br>
+
+# IDA*
+
+<br>
+find_ucs_route function in IDAStar.py expect four parameters source junction index ,destination index , f function and heuristic function .
+ and compute the shortest expected travel time from source to 
+destination according to IDA* algorithm <br>
+we choose some problems from problems.csv and output the result to IDAStarRuns.txt 
+<br>
+
+***
+
+with draw.plot(path) function in ways/draw.py we draw the paths from two junctions : <br>
+(these images in solution_img folder) <br>
+
+<img width="500" height="300" src="https://user-images.githubusercontent.com/69496372/89978566-7c6d2200-dc76-11ea-801f-009754751bc4.png">
+<img width="500" height="300" src="https://user-images.githubusercontent.com/69496372/89978574-7f681280-dc76-11ea-9d41-43afd7f21a2f.png">
+<img width="500" height="300" src="https://user-images.githubusercontent.com/69496372/89978579-80993f80-dc76-11ea-9928-517e2b17fa6e.png">
+<img width="500" height="300" src="https://user-images.githubusercontent.com/69496372/89978651-ab839380-dc76-11ea-88c8-bd25fbb8576c.png">
 
