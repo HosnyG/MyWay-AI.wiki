@@ -96,8 +96,6 @@ we choose some problems from problems.csv and output the result to IDAStarRuns.t
 with draw.plot(path) function in ways/draw.py we draw the paths from two junctions : <br>
 (these images in solution_img folder) <br>
 
-<img width="500" height="300" src="https://user-images.githubusercontent.com/69496372/89978566-7c6d2200-dc76-11ea-801f-009754751bc4.png">
-<img width="500" height="300" src="https://user-images.githubusercontent.com/69496372/89978574-7f681280-dc76-11ea-9d41-43afd7f21a2f.png">
-<img width="500" height="300" src="https://user-images.githubusercontent.com/69496372/89978579-80993f80-dc76-11ea-9928-517e2b17fa6e.png">
-<img width="500" height="300" src="https://user-images.githubusercontent.com/69496372/89978651-ab839380-dc76-11ea-88c8-bd25fbb8576c.png">
+<img width="900" alt="30730,37702" src="https://user-images.githubusercontent.com/69496372/89978893-395f7e80-dc77-11ea-9de7-ffb134958d48.png">
+<img width="900" alt="322621,232175" src="https://user-images.githubusercontent.com/69496372/89978896-39f81500-dc77-11ea-890d-ae6008f86357.png">
 
